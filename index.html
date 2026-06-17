@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>One Motors Automotora — Autos 0km y usados en Colonia Valdense | Compra, venta, financiación y permuta</title>
+  <meta name="description" content="One Motors Automotora en Colonia Valdense, Colonia (Uruguay): compra, venta, financiación y permuta de vehículos 0km y usados seleccionados. Escribinos por WhatsApp al 099 983 125." />
+
+  <!-- Open Graph / redes -->
+  <meta property="og:title" content="ONEmotors — Automotora" />
+  <meta property="og:description" content="Compra, venta, financiación y permuta de vehículos 0km y usados." />
+  <meta property="og:type" content="website" />
+
+  <!-- TODO_FAVICON: reemplazar por favicon real -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo-placeholder.svg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#hero" class="nav__logo" aria-label="ONEmotors inicio">
+        <img src="assets/logo-placeholder.svg" alt="ONEmotors" height="34" />
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Navegación principal">
+        <a href="#vehiculos">Vehículos</a>
+        <a href="#beneficios">Financiación</a>
+        <a href="#proceso">Permuta</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <a href="#contacto" class="btn btn--wa nav__cta" data-wa>
+        <span class="ico-wa" aria-hidden="true"></span> WhatsApp
+      </a>
+
+      <button class="nav__burger" id="navBurger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <p class="hero__eyebrow reveal">Automotora · Colonia Valdense, Uruguay</p>
+        <h1 class="hero__title reveal">
+          Tu próximo auto, <span class="grad">0km o usado</span><br />
+          con financiación y permuta.
+        </h1>
+        <p class="hero__sub reveal">
+          En ONEmotors compramos, vendemos y permutamos vehículos. Te asesoramos en cada paso
+          y armamos la financiación que mejor se adapta a vos.
+        </p>
+        <div class="hero__cta reveal">
+          <a href="#vehiculos" class="btn btn--primary">Ver vehículos</a>
+          <a href="#contacto" class="btn btn--ghost" data-wa>
+            <span class="ico-wa" aria-hidden="true"></span> Escribinos por WhatsApp
+          </a>
+        </div>
+        <ul class="hero__badges reveal">
+          <li><strong>+5.200</strong><span>seguidores en Instagram</span></li>
+          <li><strong>0km &amp; usados</strong><span>stock seleccionado</span></li>
+          <li><strong>Financiación</strong><span>y permuta sin vueltas</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= BENEFICIOS ================= -->
+    <section class="section" id="beneficios">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__eyebrow">Por qué ONEmotors</p>
+          <h2>Todo lo que necesitás para cambiar de auto, en un solo lugar</h2>
+        </header>
+        <div class="grid grid--4">
+          <article class="card reveal">
+            <div class="card__ico">💳</div>
+            <h3>Financiación</h3>
+            <p>Cuotas a tu medida. Te ayudamos a elegir el plan que mejor te queda.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__ico">🔁</div>
+            <h3>Permuta</h3>
+            <p>Entregás tu usado como parte de pago y te llevás otro. Tasación rápida.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__ico">🚗</div>
+            <h3>0km y usados</h3>
+            <p>Vehículos seleccionados y revisados, nuevos y usados de confianza.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__ico">🤝</div>
+            <h3>Compra &amp; venta</h3>
+            <p>¿Querés vender tu auto? Lo compramos. Asesoramiento de principio a fin.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VEHÍCULOS DESTACADOS ================= -->
+    <section class="section section--alt" id="vehiculos">
+      <div class="container">
+        <header class="section__head section__head--row reveal">
+          <div>
+            <p class="section__eyebrow">Stock destacado</p>
+            <h2>Vehículos disponibles</h2>
+          </div>
+          <a href="#" class="btn btn--outline" data-link="ml">Ver todo el stock →</a>
+        </header>
+
+        <div class="grid grid--3" id="vehiculosGrid">
+          <!-- Cards renderizadas por js/main.js desde js/vehiculos.js -->
+        </div>
+
+        <div class="vehiculos__foot reveal">
+          <p>Publicamos todo nuestro stock también en:</p>
+          <div class="vehiculos__platforms">
+            <a href="#" class="chip" data-link="ml">MercadoLibre</a>
+            <a href="#" class="chip" data-link="miauto">MiAuto</a>
+            <a href="#" class="chip" data-link="ig">Instagram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROCESO / CÓMO FUNCIONA ================= -->
+    <section class="section" id="proceso">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__eyebrow">Cómo funciona</p>
+          <h2>Cambiar de auto, en 3 pasos simples</h2>
+        </header>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">1</span>
+            <h3>Elegís tu auto</h3>
+            <p>Mirá el stock o contanos qué buscás. Te ayudamos a encontrar la mejor opción.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">2</span>
+            <h3>Cotizamos permuta y financiación</h3>
+            <p>Tasamos tu usado y armamos el plan de cuotas que mejor se adapta a vos.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">3</span>
+            <h3>Te llevás tu auto</h3>
+            <p>Cerramos la operación con toda la documentación en regla. Listo para rodar.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= BANDA CTA PERMUTA ================= -->
+    <section class="ctaband">
+      <div class="container ctaband__inner reveal">
+        <div>
+          <h2>¿Tenés un usado? Cotizá tu permuta en minutos</h2>
+          <p>Mandanos los datos de tu vehículo y te pasamos una estimación sin compromiso.</p>
+        </div>
+        <a href="#contacto" class="btn btn--primary btn--lg" data-wa>
+          <span class="ico-wa" aria-hidden="true"></span> Cotizar mi permuta
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= NOSOTROS / CONFIANZA ================= -->
+    <section class="section section--alt" id="nosotros">
+      <div class="container nosotros">
+        <div class="nosotros__text reveal">
+          <p class="section__eyebrow">Sobre ONEmotors</p>
+          <h2>Una automotora en la que podés confiar</h2>
+          <p>
+            Nos dedicamos a la compra, venta, financiación y permuta de vehículos 0km y usados.
+            Acompañamos a cada cliente en todo el proceso, con transparencia y asesoramiento real.
+          </p>
+          <ul class="checklist">
+            <li>Vehículos revisados y documentación al día</li>
+            <li>Atención personalizada por WhatsApp</li>
+            <li>Permuta y financiación flexibles</li>
+            <li>Comunidad activa de +5.200 seguidores</li>
+          </ul>
+          <a href="#contacto" class="btn btn--primary">Hablá con nosotros</a>
+        </div>
+        <div class="nosotros__cards">
+          <!-- TODO_TESTIMONIOS: reemplazar por testimonios reales de clientes -->
+          <figure class="quote reveal">
+            <blockquote>"Excelente atención, me ayudaron con la permuta y la financiación. Muy recomendable."</blockquote>
+            <figcaption>★★★★★ — Cliente ONEmotors</figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote>"Encontré el auto que buscaba y todo el proceso fue rápido y claro."</blockquote>
+            <figcaption>★★★★★ — Cliente ONEmotors</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACTO ================= -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__eyebrow">Contacto</p>
+          <h2>Estamos para ayudarte</h2>
+        </header>
+
+        <div class="contacto">
+          <!-- Datos + mapa -->
+          <div class="contacto__info reveal">
+            <ul class="info-list">
+              <li>
+                <span class="info-list__ico">📍</span>
+                <div><strong>Dirección</strong><br />Colonia Valdense, Departamento de Colonia, Uruguay<br /><span class="info-list__muted">Plus Code: MP7P+R98 · 70400</span></div>
+              </li>
+              <li>
+                <span class="info-list__ico">🕒</span>
+                <div><strong>Horarios</strong><br />Lunes a sábado: 8:00–12:30 y 13:00–18:00<br />Domingo: cerrado</div>
+              </li>
+              <li>
+                <span class="info-list__ico">📱</span>
+                <div><strong>WhatsApp / Teléfono</strong><br /><a href="#" data-wa>099 983 125</a></div>
+              </li>
+              <li>
+                <span class="info-list__ico">📷</span>
+                <div><strong>Instagram</strong><br /><a href="#" data-link="ig">@onemotors_automotora</a></div>
+              </li>
+            </ul>
+
+            <div class="map">
+              <iframe
+                title="Ubicación One Motors Automotora — Colonia Valdense"
+                src="https://www.google.com/maps?q=One+Motors+Automotora+Colonia+Valdense&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+
+          <!-- Formulario -->
+          <div class="contacto__form reveal">
+            <!-- TODO_FORMSPREE_ID: crear formulario en https://formspree.io y pegar el ID -->
+            <form id="leadForm" action="https://formspree.io/f/TODO_FORMSPREE_ID" method="POST" novalidate>
+              <h3>Dejanos tu consulta</h3>
+              <div class="field">
+                <label for="f-nombre">Nombre</label>
+                <input id="f-nombre" name="nombre" type="text" required autocomplete="name" />
+              </div>
+              <div class="field">
+                <label for="f-tel">Teléfono / WhatsApp</label>
+                <input id="f-tel" name="telefono" type="tel" required autocomplete="tel" />
+              </div>
+              <div class="field">
+                <label for="f-interes">Vehículo de interés</label>
+                <input id="f-interes" name="interes" type="text" placeholder="Ej. SUV, 0km, permuta…" />
+              </div>
+              <div class="field">
+                <label for="f-msg">Mensaje</label>
+                <textarea id="f-msg" name="mensaje" rows="4" placeholder="Contanos qué estás buscando"></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary btn--block">Enviar consulta</button>
+              <p class="form__hint">También podés escribirnos directo por <a href="#" data-wa>WhatsApp</a>.</p>
+              <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/logo-placeholder.svg" alt="ONEmotors" height="30" />
+        <p>Compra · venta · financiación · permuta de vehículos 0km y usados.</p>
+      </div>
+      <nav class="footer__links" aria-label="Enlaces">
+        <a href="#vehiculos">Vehículos</a>
+        <a href="#beneficios">Financiación</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="footer__social">
+        <a href="#" data-link="ig" aria-label="Instagram">Instagram</a>
+        <a href="#" data-link="ml" aria-label="MercadoLibre">MercadoLibre</a>
+        <a href="#" data-link="miauto" aria-label="MiAuto">MiAuto</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <span>© <span id="year"></span> ONEmotors. Todos los derechos reservados.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="#" class="wa-float" data-wa aria-label="Escribinos por WhatsApp">
+    <span class="ico-wa ico-wa--lg" aria-hidden="true"></span>
+  </a>
+
+  <script src="js/vehiculos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
